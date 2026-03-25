@@ -1,6 +1,6 @@
 # 📘 Wiki del Proyecto
 
-## 👥 Integrantes
+## Integrantes
 - Ramón Espinosa
 - Juan José Córdoba
 - Héctor Melgarejo
@@ -8,7 +8,7 @@
 
 ---
 
-## 🔄 Iteraciones
+## Iteraciones
 
 - [[Inception]]
 - [[Sprint 1]]
