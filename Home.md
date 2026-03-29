@@ -1,4 +1,4 @@
-# 📘 Wiki del Proyecto
+# Wiki del Proyecto
 
 ## Integrantes
 - Ramón Espinosa
